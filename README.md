@@ -2,7 +2,7 @@
 
 ## About Me 🚀
 
-Hello! I'm Fan Yang, an ECE graduate student at Duke University. I have a strong background in C++, data structures, and databases, and I'm constantly exploring new technologies to broaden my skill set.
+Hello! I'm Fan Yang, a graduated student with ECE background.~~I have a strong background in C++, data structures, and databases, and I'm constantly exploring new technologies to broaden my skill set.~~  I took a detour out of software development, then the AI agent wave crashed in. Now I'm learning to surf it instead of just staring at the foam.
 
 ### Key Skills 🛠️
 
@@ -20,6 +20,7 @@ Hello! I'm Fan Yang, an ECE graduate student at Duke University. I have a strong
 
 - Sports: 🏀, 🏈, 🏓️, 🏎️
 - Music: K-pop, Hip-Hop
+- Photography
 
 ## Let's Connect 🤝
 
